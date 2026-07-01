@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Lost & Found Portal</title>
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🎒 Campus Lost & Found
+        </div>
+
+        <div class="nav-right">
+
+            <!-- Theme Button -->
+            <button id="themeBtn" onclick="toggleTheme()">
+                🌙 Theme
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Campus Lost & Found Portal
+            </h1>
+
+            <p>
+                Easily report lost items, upload found items,
+                and help students reconnect with their belongings.
+            </p>
+
+            <!-- Search Box -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search Lost or Found Items...">
+
+            </div>
+
+            <!-- Hero Buttons -->
+
+            <div class="hero-buttons">
+
+                <a href="#lostSection" class="btn lostBtn">
+                    Report Lost Item
+                </a>
+
+                <a href="#foundSection" class="btn foundBtn">
+                    Report Found Item
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- =========================
+         MAIN CONTAINER
+    ========================== -->
+
+    <main class="container">
+
+        <!-- =========================
+             LOST ITEM FORM
+        ========================== -->
+
+        <section id="lostSection" class="form-section">
+
+            <div class="section-title">
+
+                <h2>
+                    🔴 Report Lost Item
+                </h2>
+
+                <p>
+                    Fill in the details of the lost item.
+                </p>
+
+            </div>
+
+            <div class="form">
+
+                <input
+                    type="text"
+                    id="lostName"
+                    placeholder="Your Name">
+
+                <input
+                    type="text"
+                    id="lostItem"
+                    placeholder="Item Name">
+
+                <input
+                    type="text"
+                    id="lostPlace"
+                    placeholder="Last Seen Location">
+
+                <input
+                    type="text"
+                    id="lostContact"
+                    placeholder="Contact Number">
+
+                <input
+                    type="file"
+                    id="lostImg"
+                    accept="image/*">
+
+                <button onclick="addLost()">
+                    Add Lost Item
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+             FOUND ITEM FORM
+        ========================== -->
+
+        <section id="foundSection" class="form-section">
+
+            <div class="section-title">
+
+                <h2>
+                    🟢 Report Found Item
+                </h2>
+
+                <p>
+                    Submit the details of the found item.
+                </p>
+
+            </div>
+
+            <div class="form">
+
+                <input
+                    type="text"
+                    id="foundName"
+                    placeholder="Finder Name">
+
+                <input
+                    type="text"
+                    id="foundItem"
+                    placeholder="Item Name">
+
+                <input
+                    type="text"
+                    id="foundPlace"
+                    placeholder="Found Location">
+
+                <input
+                    type="text"
+                    id="foundContact"
+                    placeholder="Contact Number">
+
+                <input
+                    type="file"
+                    id="foundImg"
+                    accept="image/*">
+
+                <button onclick="addFound()">
+                    Add Found Item
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+             UPLOADED ITEMS
+        ========================== -->
+
+        <section class="uploaded-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    📂 Uploaded Items
+                </h2>
+
+                <p>
+                    Browse all reported Lost and Found items.
+                </p>
+
+            </div>
+
+            <!-- Lost Items -->
+
+            <div class="uploaded-box">
+
+                <h3 class="lost-heading">
+                    🔴 Lost Items
+                </h3>
+
+                <div
+                    id="lostList"
+                    class="list">
+
+                </div>
+
+            </div>
+
+            <!-- Found Items -->
+
+            <div class="uploaded-box">
+
+                <h3 class="found-heading">
+                    🟢 Found Items
+                </h3>
+
+                <div
+                    id="foundList"
+                    class="list">
+
+                </div>
+
+            </div>
+                    </section>
+
+    </main>
+
+    <!-- =========================
+         BACK TO TOP BUTTON
+    ========================== -->
+
+    <button id="topBtn" class="top-btn" onclick="scrollToTop()">
+        ↑
+    </button>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-left">
+
+                <h2>🎒 Campus Lost & Found Portal</h2>
+
+                <p>
+                    A simple platform to help students report,
+                    search and recover lost belongings inside
+                    the campus.
+                </p>
+
+            </div>
+
+            <div class="footer-center">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#lostSection">Lost Item</a>
+                    </li>
+
+                    <li>
+                        <a href="#foundSection">Found Item</a>
+                    </li>
+
+                    <li>
+                        <a href="#search">Search</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-right">
+
+                <h3>Features</h3>
+
+                <ul>
+
+                    <li>✔ Lost Item Reporting</li>
+
+                    <li>✔ Found Item Reporting</li>
+
+                    <li>✔ Image Upload</li>
+
+                    <li>✔ Search Items</li>
+
+                    <li>✔ Dark / Light Theme</li>
+
+                    <li>✔ Local Storage Support</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Campus Lost & Found Portal |
+            Developed using HTML, CSS and JavaScript
+        </p>
+
+    </footer>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="scipt.js"></script>
+
+</body>
+
+</html>
